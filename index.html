@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>hey dudu, open this bb ❤️</title>
+  <style>
+    body {
+      background: #ffd6e7;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 100px;
+      overflow: hidden;
+    }
+
+    .box {
+      background: white;
+      padding: 40px;
+      border-radius: 20px;
+      display: inline-block;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      position: relative;
+    }
+
+    button {
+      padding: 12px 30px;
+      font-size: 18px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      margin: 10px;
+      transition: 0.2s;
+      position: relative;
+    }
+
+    #yesBtn { background: #ff4d88; color: white; }
+    #noBtn { background: #ddd; }
+
+    #celebrate {
+      display: none;
+      margin-top: 20px;
+    }
+
+    img {
+      width: 250px;
+      border-radius: 15px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="box">
+    <h1>hey duduvave, will you be my valentine? 💘</h1>
+
+    <button id="yesBtn" onclick="sayYes()">Yes</button>
+    <button id="noBtn" onmouseover="moveButton()">No</button>
+
+    <div id="celebrate">
+      <h2>YAYYY BABY 🥳💖</h2>
+      <img src="https://media.giphy.com/media/MDJ9IbxxvDUQM/giphy.gif">
+    </div>
+  </div>
+
+  <script>
+    function sayYes() {
+      document.getElementById("celebrate").style.display = "block";
+    }
+
+    function moveButton() {
+      const btn = document.getElementById("noBtn");
+      btn.style.position = "absolute";
+      btn.style.top = Math.random() * window.innerHeight + "px";
+      btn.style.left = Math.random() * window.innerWidth + "px";
+    }
+  </script>
+</body>
+</html>
